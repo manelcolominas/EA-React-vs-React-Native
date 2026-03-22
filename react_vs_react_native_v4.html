@@ -1,0 +1,170 @@
+
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+
+  .slide {
+    background: #0F172A;
+    border-radius: 16px;
+    padding: 40px 44px 48px;
+    font-family: var(--font-sans, sans-serif);
+  }
+
+  .slide-title { text-align: center; margin-bottom: 36px; }
+  .slide-title h1 { font-size: 32px; font-weight: 500; color: #F1F5F9; margin-bottom: 10px; }
+  .slide-title p  { font-size: 18px; color: #64748B; }
+
+  table { width: 100%; border-collapse: separate; border-spacing: 0; table-layout: fixed; }
+
+  thead th { padding: 22px 24px; font-size: 21px; font-weight: 500; text-align: left; }
+  .th-feature { background: #1E293B; color: #94A3B8; border-radius: 10px 0 0 0; width: 20%; }
+  .th-react   { background: #0C2D48; color: #38BDF8; text-align: center; width: 40%; }
+  .th-native  { background: #062E12; color: #4ADE80; text-align: center; border-radius: 0 10px 0 0; width: 40%; }
+
+  .th-icon { display: block; font-size: 28px; margin-bottom: 6px; }
+  .th-sub  { display: block; font-size: 15px; opacity: 0.7; font-weight: 400; margin-top: 5px; }
+
+  tbody tr:nth-child(odd)  td { background: #1E293B; }
+  tbody tr:nth-child(even) td { background: #162032; }
+  tbody tr:last-child td:first-child { border-radius: 0 0 0 10px; }
+  tbody tr:last-child td:last-child  { border-radius: 0 0 10px 0; }
+
+  td { padding: 22px 24px; line-height: 1.6; vertical-align: middle; }
+
+  .td-feature { color: #94A3B8; font-weight: 500; font-size: 15px; text-transform: uppercase; letter-spacing: 0.07em; }
+  .td-react   { color: #CBD5E1; text-align: center; border-left: 2px solid #0F3457; }
+  .td-native  { color: #CBD5E1; text-align: center; border-left: 2px solid #0B2E19; }
+
+  .highlight-blue  { color: #38BDF8; font-weight: 500; font-size: 20px; }
+  .highlight-green { color: #4ADE80; font-weight: 500; font-size: 20px; }
+
+  .sub { font-size: 15px; color: #64748B; margin-top: 6px; display: block; }
+
+  .tag { display: inline-block; padding: 7px 16px; border-radius: 20px; font-size: 16px; font-weight: 500; }
+  .tag-blue  { background: #0C3058; color: #38BDF8; border: 1px solid #1A4E7A; }
+  .tag-green { background: #062E12; color: #4ADE80; border: 1px solid #0F4A20; }
+  .tag-amber { background: #2D1A02; color: #FBBF24; border: 1px solid #4A2E06; }
+
+  .code-row { display: flex; justify-content: center; gap: 8px; flex-wrap: wrap; margin-bottom: 6px; }
+
+  .code-tag {
+    font-family: var(--font-mono, monospace);
+    font-size: 16px;
+    background: #0A1628;
+    padding: 6px 12px;
+    border-radius: 6px;
+    display: inline-block;
+  }
+  .bracket { color: #64748B; }
+  .tag-div   { color: #60A5FA; }
+  .tag-p     { color: #A78BFA; }
+  .tag-img   { color: #34D399; }
+  .tag-view  { color: #FB923C; }
+  .tag-text  { color: #F472B6; }
+  .tag-image { color: #FACC15; }
+
+  .legend { display: flex; gap: 28px; justify-content: center; margin-top: 30px; flex-wrap: wrap; }
+  .legend-item { display: flex; align-items: center; gap: 9px; font-size: 15px; color: #64748B; }
+  .legend-dot  { width: 10px; height: 10px; border-radius: 50%; }
+</style>
+
+<div class="slide">
+  <div class="slide-title">
+    <h1>React (Web) vs React Native (Mòbil)</h1>
+    <p>Comparativa de les principals diferències entre les dues plataformes</p>
+  </div>
+
+  <table>
+    <thead>
+      <tr>
+        <th class="th-feature">Característica</th>
+        <th class="th-react">
+          <span class="th-icon">🌐</span>
+          React
+          <span class="th-sub">Navegador Web</span>
+        </th>
+        <th class="th-native">
+          <span class="th-icon">📱</span>
+          React Native
+          <span class="th-sub">iOS &amp; Android</span>
+        </th>
+      </tr>
+    </thead>
+    <tbody>
+
+      <tr>
+        <td class="td-feature">Entorn</td>
+        <td class="td-react">
+          <span class="highlight-blue">Navegador web</span>
+          <span class="sub">Chrome, Firefox, Safari…</span>
+        </td>
+        <td class="td-native">
+          <span class="highlight-green">Dispositiu mòbil</span>
+          <span class="sub">iOS &amp; Android natius</span>
+        </td>
+      </tr>
+
+      <tr>
+        <td class="td-feature">Components</td>
+        <td class="td-react">
+          <div class="code-row">
+            <span class="code-tag"><span class="bracket">&lt;</span><span class="tag-div">div</span><span class="bracket">&gt;</span></span>
+            <span class="code-tag"><span class="bracket">&lt;</span><span class="tag-p">p</span><span class="bracket">&gt;</span></span>
+            <span class="code-tag"><span class="bracket">&lt;</span><span class="tag-img">img</span><span class="bracket">&gt;</span></span>
+          </div>
+          <span class="sub">Elements HTML estàndard</span>
+        </td>
+        <td class="td-native">
+          <div class="code-row">
+            <span class="code-tag"><span class="bracket">&lt;</span><span class="tag-view">View</span><span class="bracket">&gt;</span></span>
+            <span class="code-tag"><span class="bracket">&lt;</span><span class="tag-text">Text</span><span class="bracket">&gt;</span></span>
+            <span class="code-tag"><span class="bracket">&lt;</span><span class="tag-image">Image</span><span class="bracket">&gt;</span></span>
+          </div>
+          <span class="sub">Components natius propis</span>
+        </td>
+      </tr>
+
+      <tr>
+        <td class="td-feature">Renderització</td>
+        <td class="td-react">
+          <span class="tag tag-blue">Virtual DOM</span>
+          <span class="sub">Actualitza el DOM del navegador</span>
+        </td>
+        <td class="td-native">
+          <span class="tag tag-green">Nativa directa</span>
+          <span class="sub">Converteix a elements iOS/Android</span>
+        </td>
+      </tr>
+
+      <tr>
+        <td class="td-feature">Estils</td>
+        <td class="td-react">
+          <span class="highlight-blue">CSS complet</span>
+          <span class="sub">Flexbox, Grid, animacions CSS</span>
+        </td>
+        <td class="td-native">
+          <span class="highlight-green">StyleSheet (JS/TS)</span>
+          <span class="sub">Objectes JS, sense cascada CSS</span>
+        </td>
+      </tr>
+
+      <tr>
+        <td class="td-feature">Accés APIs</td>
+        <td class="td-react">
+          <span class="tag tag-amber">Limitat pel navegador</span>
+          <span class="sub">Sandboxed, permisos restringits</span>
+        </td>
+        <td class="td-native">
+          <span class="tag tag-green">Accés complet al hardware</span>
+          <span class="sub">📷 Càmera · 📍 GPS · 🔔 Push</span>
+        </td>
+      </tr>
+
+    </tbody>
+  </table>
+
+  <div class="legend">
+    <div class="legend-item"><div class="legend-dot" style="background:#38BDF8"></div>React Web</div>
+    <div class="legend-item"><div class="legend-dot" style="background:#4ADE80"></div>React Native Mòbil</div>
+    <div class="legend-item"><div class="legend-dot" style="background:#FBBF24"></div>Limitació destacada</div>
+  </div>
+</div>
